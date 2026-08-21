@@ -13,6 +13,7 @@
      default))
  '(display-line-numbers-type 'relative)
  '(evil-undo-system 'undo-fu)
+ '(indent-tabs-mode nil)
  '(initial-major-mode 'fundamental-mode)
  '(make-backup-files nil)
  '(package-native-compile t)

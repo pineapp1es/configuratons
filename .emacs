@@ -139,11 +139,6 @@
 
 ;; set ace window keys
 (setopt aw-keys '(?a ?s ?d ?f ?g ?h ?j ?k ?l))
-(global-set-key (kbd "M-o") 'ace-window)
-(evil-define-key 'normal 'global (kbd "C-w C-w") 'ace-window)
-
-;; key to switch to scratch buffer
-(global-set-key (kbd "C-x C-z") 'scratch-buffer)
 
 ;; enable workspaces with persp mode
 (setopt persp-mode-prefix-key (kbd "C-c p"))
@@ -160,15 +155,6 @@
 
 ;; enable visible bell
 (setopt visible-bell t)
-
-;; Make ESC quit prompts
-(global-set-key (kbd "<escape>") 'keyboard-escape-quit)
-
-;; comp mode keybind
-(global-set-key (kbd "C-x C-c") 'compile)
-
-;; revert buffer keybind
-(global-set-key (kbd "C-c b r") 'revert-buffer)
 
 ;; always show line numbers
 (global-display-line-numbers-mode 1)
@@ -190,14 +176,43 @@
 ;; dont make backup files
 (setopt make-back-files nil)
 
+;; send all deletions to trash
+(setq delete-by-moving-to-trash t)
+
+;; ============================
+;;      GENERAL KEYBINDS
+;; ============================
+
+;; Make ESC quit prompts
+(global-set-key (kbd "<escape>") 'keyboard-escape-quit)
+
 ;; incremental search keybind
 (global-set-key (kbd "C-s") 'isearch-forward)
+
+;; comp mode keybind
+(global-set-key (kbd "C-x C-c") 'compile)
+
+;; revert buffer keybind
+(global-set-key (kbd "C-c b r") 'revert-buffer)
+
+;; next buffer keybind
+(global-set-key (kbd "C-c b n") 'next-buffer)
+
+;; previos buffer keybind
+(global-set-key (kbd "C-c b p") 'previous-buffer)
+
+;; kill buffer keybind
+(global-set-key (kbd "C-c b k") 'kill-current-buffer)
 
 ;; stop quitting bymistake
 (global-unset-key (kbd "C-z"))
 
-;; send all deletions to trash
-(setq delete-by-moving-to-trash t)
+;; key to switch to scratch buffer
+(global-set-key (kbd "C-x C-z") 'scratch-buffer)
+
+;; ace window keybind
+(global-set-key (kbd "M-o") 'ace-window)
+(evil-define-key 'normal 'global (kbd "C-w C-w") 'ace-window)
 
 ;; ============================
 ;;         PROGRAMMER
@@ -210,17 +225,22 @@
 
   ;; ----------- PYTHON
   (add-to-list 'eglot-server-programs
-               `(python-mode
+               `((python-mode python-ts-mode)
                  . ("pylsp")))
+
+  ;; ----------- JAVASCRIPT/TYPESCRIPT
+  (add-to-list 'eglot-server-programs
+               `((js-mode typescript-mode js-ts-mode typescript-ts-mode)
+                 . ("tsc" "--lsp" "--stdio")))
 
   ;; ----------- KOTLIN
   (add-to-list 'eglot-server-programs
-               `(kotlin-mode
+               `(kotlin-mode 
                  . ("/mnt/shared/linux/programs/kotlin-server-262.7569.0/bin/intellij-server" "--stdio")))
 
   ;; ----------- JAVA
   (add-to-list 'eglot-server-programs
-               `(java-mode
+               `((java-mode java-ts-mode)
                  . ("/mnt/shared/linux/programs/jdt-language-server-1.60.0-202606262232/bin/jdtls" "--stdio")))
 
   ;; ----------- DART
@@ -234,7 +254,12 @@
    ("C-c k" . eldoc-print-current-symbol-info)
    ("C-c r" . eglot-rename)
    ("C-c d" . eglot-find-implementation)
-   ))
+   )
+  )
+
+;; ././././././././././ DART MODE ./././././././././
+
+(add-hook 'dart-mode-hook (lambda () (setq tab-width 2)))
 
 ;; ============================
 ;;            DIRED
@@ -352,7 +377,7 @@
   (switch-to-buffer "*scratch*") ;; added by me
   (delete-other-windows)         ;; added by me
   )
-(global-set-key (kbd "C-c b k a") 'kill-all-buffer-n-windows)
+(global-set-key (kbd "C-c b a k") 'kill-all-buffer-n-windows)
 ;; -----------------------------------------------------------------------------------------
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; TEMPORARY/TESTING ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;

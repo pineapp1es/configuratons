@@ -1,8 +1,8 @@
-max-visible=5
+max-visible=3
 sort=-time
 layer=overlay
-anchor=bottom-left
-margin=15
+anchor=top-left
+margin=0
 padding=12
 width=320
 height=100

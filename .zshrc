@@ -46,7 +46,7 @@ alias wifi-on="nmcli radio wifi on"
 alias hotspot-on='nmcli device wifi hotspot ssid "pineapple-hotspot" password'
 alias hotspot-on-prev-password='nmcli device wifi hotspot ssid "pineapple-hotspot"'
 # - mount aliases
-alias mount-fa="sudo mount -o gid=100,umask=002"
+alias mount-fa="sudo mount -o gid=1000,umask=000"
 alias mount-window="mount-fa /dev/nvme0n1p3 /mnt/window"
 alias mount-shared="mount-fa /dev/nvme0n1p6 /mnt/shared"
 # - battery
