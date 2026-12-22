@@ -11,13 +11,18 @@
    '("18a1d83b4e16993189749494d75e6adb0e15452c80c431aca4a867bcc8890ca9"
      "51fa6edfd6c8a4defc2681e4c438caf24908854c12ea12a1fbfd4d055a9647a3"
      default))
+ '(dired-subtree-line-prefix "   ")
  '(display-line-numbers-type 'relative)
  '(evil-undo-system 'undo-fu)
  '(indent-tabs-mode nil)
  '(initial-major-mode 'fundamental-mode)
  '(make-backup-files nil)
  '(package-native-compile t)
- '(package-selected-packages nil)
+ '(package-selected-packages
+   '(ace-window anzu browse-kill-ring company dart-mode dired-subtree
+                emms evil-collection evil-multiedit gruvbox-theme
+                ivy-prescient kotlin-mode lox-mode magit perspective
+                pyvenv typescript-mode undo-fu))
  '(python-indent-offset 4)
  '(vc-follow-symlinks t)
  '(window-divider-default-places 'bottom-only))

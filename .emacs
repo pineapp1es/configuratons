@@ -95,11 +95,15 @@
   :diminish
   :init (global-anzu-mode +1))
 
+;; dired tree view?
+(use-package dired-subtree)
+
 ;; programmer language stuff
 (use-package dart-mode)
 (use-package kotlin-mode)
 (use-package typescript-mode)
 (use-package pyvenv)
+(use-package lox-mode)
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; CONFIGURATION
@@ -241,7 +245,7 @@
   ;; ----------- JAVA
   (add-to-list 'eglot-server-programs
                `((java-mode java-ts-mode)
-                 . ("/mnt/shared/linux/programs/jdt-language-server-1.60.0-202606262232/bin/jdtls" "--stdio")))
+                 . ("/mnt/shared/linux/programs/jdt-language-server/bin/jdtls" "--stdio")))
 
   ;; ----------- DART
   (add-to-list 'eglot-server-programs
@@ -381,7 +385,6 @@
 ;; -----------------------------------------------------------------------------------------
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; TEMPORARY/TESTING ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 (message "loaded config!")

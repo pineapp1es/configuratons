@@ -97,7 +97,7 @@ export PATH="$SHARED/linux/programs/flutter/bin:$PATH"
 export GRADLE_USER_HOME="/mnt/shared/dev/gradle"
 
 # java home (duh duh)
-export JAVA_HOME="/usr/lib/jvm/java-26-openjdk"
+export JAVA_HOME="/usr/lib/jvm/default"
 export PATH="$JAVA_HOME/bin:$PATH"
 
 eval $(dircolors ~/.dircolors)
@@ -113,3 +113,7 @@ eval $(dircolors ~/.dircolors)
 # echo " ░█▀▀░░█░░█░█░█▀▀░█▀█░█▀▀░█▀▀░█░░░█▀▀░"
 # echo " ░▀░░░▀▀▀░▀░▀░▀▀▀░▀░▀░▀░░░▀░░░▀▀▀░▀▀▀░"
 # echo " ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░"
+
+# export NVM_DIR="$HOME/.nvm"
+# [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+# [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
