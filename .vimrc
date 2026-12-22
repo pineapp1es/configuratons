@@ -31,8 +31,8 @@ set visualbell
 set mouse+=a
 
 " rmoev menu bar in gui
-:set guioptions -=m 
+" :set guioptions -=m 
 " remove toolbar in gui
-:set guioptions -=T
+" :set guioptions -=T
 " change color in gui
 :colorscheme slate
