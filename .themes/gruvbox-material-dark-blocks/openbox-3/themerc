@@ -8,7 +8,8 @@
 
 # Menu
 menu.border.color: #282828
-menu.border.width: 8
+menu.border.width: 0
+# menu.border.width: 8
 menu.overlap.x: -10
 
 menu.title.bg: Solid Flat
@@ -33,7 +34,8 @@ menu.separator.padding.height: 6
 
 # Active window
 window.active.border.color: #ff8888
-window.active.border.size: 1
+# window.active.border.size: 1
+window.active.border.size: 0
 
 
 window.active.title.bg: flat solid
@@ -120,7 +122,8 @@ window.inactive.button.max.toggled.pressed.image.color: #6c782e
 window.inactive.button.max.toggled.hover.image.color: #a9b665
 
 # OSD
-osd.border.width: 1
+# osd.border.width: 1
+osd.border.width: 0
 osd.border.color: #d8a657
 
 osd.bg: flat solid
@@ -163,7 +166,8 @@ menu.title.text.font:shadow=n
 
 
 # Everything else
-border.width: 2
+# border.width: 2
+border.width: 0
 padding.width: 5
 padding.height: 4
 window.handle.width: 0

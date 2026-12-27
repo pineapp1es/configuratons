@@ -1,4 +1,3 @@
-
 [Default Applications]
 inode/directory=yazi.desktop
 20260601_17h17m40s_grim.png=imv.desktop
@@ -26,3 +25,6 @@ image/avif=imv.desktop
 image/jxl=imv.desktop
 image/webp=imv.desktop
 image/qoi=imv.desktop
+
+[Added Associations]
+image/x-portable-pixmap=okularApplication_kimgio.desktop;
